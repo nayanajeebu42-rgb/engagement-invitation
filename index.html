@@ -259,7 +259,7 @@ body.opened .mbtn{display:block}
 </div>
 <script>
 (function(){
-var EMAILS=[]; /* couple's mail ids, e.g. ["a@x.com","b@y.com"] */
+var EMAILS=["nayanaanna42@gmail.com"]; /* couple's mail ids, e.g. ["a@x.com","b@y.com"] */
 function mail(subject,body){if(!EMAILS.length)return false;location.href='mailto:'+EMAILS.join(',')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return true}
 function done(el,form,sent){form.style.display='none';el.style.display='block';el.textContent=sent?'Thank you! Your mail app should open with your message. Please press Send to deliver it.':'Thank you! (Sample page: nothing is sent yet.)'}
 var f=document.getElementById('f');if(f)f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);
